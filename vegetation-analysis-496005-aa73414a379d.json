@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "vegetation-analysis-496005",
+  "private_key_id": "aa73414a379d765ac89f3ed6caa2e9f5e74ca6d0",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC5abyrqExN7Htb\neyBocnfonSOTPdvkZB0QfshRepVZZx9epxkK4jzyxW8ZypKNTsdGQCxn7Nd+Kquk\nBoFCkgmh5rQsn/y7ogPC5Nt4EjmEslLhlTDnysYam217A54FsCVfFaa2VnJhPOHJ\naHokQQgEk0fZPJrSOrt+uMliyD5Xwc71ikud1CdTfw+Gz3hMKPSNXEo+elGhjB+I\npLPm/gnU8H3iRG7gW0MPr1n8FwUP8A2fS2hskf7thmDyDFUzRGZA/zDDYwRKaJIO\nupPel3+N6WJil+1BUEpoz8JNiIwJ3KfxJkhFsB+87AxSz7BwMUVEvRjkNEugcQ9N\nObUdDEL9AgMBAAECggEAGLbxNQFvQGDSFaDdMkb12E4f6JfRiIlWvXTk30WDhGIE\nUrHb2vFKtgKeu1WfANJ8Kg9SS/0MQW9PJ0NNthGw0oGlyR//SISBU1h9r6zgOWGq\nvhKMrQ0AqJnIt2HFTdVLufexG/N8dh0vLJFuXIhFmRSHunuDWJwHE45um6n882Xy\nNVYroeg+ML4cgZlAGIkOJjCAfWrKribX2E5kvN409E1RYBtz6pVh0/7Zmc8x6NTZ\nna12UDuSRosqcm9e9AYW+nALtq84JuSflRLIwCSNiv5KtAekZLmG6D8E1HBeZl4S\nsIiipYt3HkJLKKDghAb1EZvg9BXDxcigqM+c2sa1SQKBgQDl/HAaTlHXIh2sDShD\nb99PoVB9tSDMlLvB8+mb2EcTSDLApttZCpPoTcOxGpLsylQM8nrTcux2YDw8YzOH\nIfq7oxeaVQ1crFkMwgIbk4tQMCgF3OAa+t8bJiRHyPOtMunPskT6e4N+pi4uu7CR\npAfFXyaPNpkYKbz0Ai++W1pjJQKBgQDOYqAYRG2ZY7mEAxmhBDJMKGNBDDeLknGF\nO8EXxXvD38Leom3xH1FgLreLpQeHLsfWQWU+7E03Mr8irBV2RBJj3eI/7HFWhw45\nhNQji62L/YBBQIbGTPq84CJnIGtDJK45xsO63zChxVt4NmC47ARtFqc7gEtmlajk\nT8khHNxE+QKBgGDlxuWOcfTOLuo6cOhYziFiueL82WDYmXLSLW635No+5QM+SdRu\nHHsXqIeJxrV1WYxK7W0BUpddXIOk2CTrMBS2Vk9z3jlZc/toEjNEKsISSAqQUOuN\nH0r0+vwzslcayF/1oBJYz8Igifyun2n9TjjeKgTU4BPKIg48jZkKLD7xAoGBAL/p\na+9E6hlBZ0e/Tjyw10iEIc9h2eC6Wz9GEkbVh0Hbt6wopE0cDyJ+LoT2/2oP8Rll\nlA0P1LloQd2u4QIpSGR+9hz082s/iNWpk04+WzGal4GVy/1npZyuWq9EsRktaakm\nD+mcEu/KwkSlZAlwxqjd8MHeib6pmfQ70M4utRCZAoGBAJfGfSHcI+e8MqTmmrK5\nupPcmYPEO4uR6Qi/JRAT42w2kjwGPyHVUy+0kHiSdibhr/Ykru0s2XZcBmMn4ZdA\nFhkOYWmjMXywsMY3OvPYO1v4ZrO1GGDe09npFN2bgFQUYKYXdxSxZi7OEZQoiWmz\nCjjhRYj2c7vi/v2ducaxMrWz\n-----END PRIVATE KEY-----\n",
+  "client_email": "vegetation-analysis-496005@vegetation-analysis-496005.iam.gserviceaccount.com",
+  "client_id": "104679990403464658938",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vegetation-analysis-496005%40vegetation-analysis-496005.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
